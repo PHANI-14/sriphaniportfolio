@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Banala Sri Phani | Python Backend Developer</title>
+<meta name="claude:search" content="Personal portfolio website of Banala Sri Phani, a Python Backend Developer in Hyderabad. Dark navy single-page site with hero, skills, experience timeline, four project case studies in modals, education and a contact form. Similar to a developer portfolio template.">
+<meta name="description" content="Banala Sri Phani, Python Backend Developer in Hyderabad. Flask, REST APIs, MongoDB and microservices for inventory planning and supply chain applications.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0b1220;--bg2:#101a2e;--card:#121d33;--line:#22304d;--tx:#e8edf7;--mu:#9aa8c2;--ac:#22d3ee;--ac2:#3b82f6;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{font:500 13px/1 ui-monospace,Menlo,monospace;color:var(--ac);letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.lead{color:var(--mu);max-width:640px;margin:0 0 40px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 18px "Space Grotesk",sans-serif}.logo span{color:var(--ac)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--mu);font-size:14px;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav ul a:hover,nav ul a.on{color:var(--tx);border-color:var(--ac)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;transition:.2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.btn.p{background:var(--ac);color:#04222a;border-color:var(--ac)}
+.btn.p:hover{box-shadow:0 8px 30px rgba(34,211,238,.25)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+#home{padding:110px 0 90px;position:relative;overflow:hidden}
+#home::before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;background:radial-gradient(circle,rgba(34,211,238,.13),transparent 65%);pointer-events:none}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mu);border:1px solid var(--line);padding:6px 14px;border-radius:99px;margin-bottom:26px}
+.dot{width:8px;height:8px;border-radius:50%;background:#34d399}
+h1{font-size:clamp(44px,9vw,92px);letter-spacing:-.03em;margin-bottom:14px}
+.role{font:600 clamp(20px,3vw,28px) "Space Grotesk",sans-serif;color:var(--ac);margin-bottom:22px}
+.intro{color:var(--mu);max-width:620px;font-size:18px;margin:0 0 32px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.soc{display:flex;gap:10px;margin-top:30px}
+.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;color:var(--mu);transition:.2s}
+.soc a:hover{color:var(--ac);border-color:var(--ac)}
+.soc svg{width:18px;height:18px;fill:currentColor}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chip{font:500 12.5px ui-monospace,Menlo,monospace;color:var(--mu);border:1px solid var(--line);background:var(--bg2);padding:5px 11px;border-radius:7px}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#2f4570}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about p{color:var(--mu);margin:0 0 16px}
+.facts .card{padding:20px;margin-bottom:14px}
+.facts b{display:block;font:600 13px ui-monospace,monospace;color:var(--ac);margin-bottom:4px}
+.facts span{color:var(--mu);font-size:15px}
+.skill h3{font-size:17px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.skill h3 i{font:600 11px ui-monospace,monospace;color:var(--ac);background:rgba(34,211,238,.1);padding:4px 7px;border-radius:6px;font-style:normal}
+.tl{position:relative;padding-left:30px;border-left:1px solid var(--line);display:grid;gap:22px}
+.tl .card{position:relative}
+.tl .card::before{content:"";position:absolute;left:-37px;top:30px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--ac)}
+.tl .main{border-color:rgba(34,211,238,.45);background:linear-gradient(180deg,#14233c,var(--card))}
+.tl .main::before{background:var(--ac);box-shadow:0 0 0 5px rgba(34,211,238,.15)}
+.when{font:500 13px ui-monospace,monospace;color:var(--ac)}
+.tl h3{font-size:22px;margin:6px 0 2px}.org{color:var(--mu);margin-bottom:14px}
+.tl ul{margin:0 0 16px;padding-left:18px;color:var(--mu)}.tl li{margin-bottom:6px}
+.sub{font:600 13px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin:0 0 18px;display:flex;align-items:center;gap:12px}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.proj{display:flex;flex-direction:column;gap:12px}
+.proj .dom{font:500 12px ui-monospace,monospace;color:var(--ac);letter-spacing:.08em;text-transform:uppercase}
+.proj h3{font-size:24px}.proj p{color:var(--mu);margin:0;flex:1}
+.proj .btn{align-self:flex-start;padding:10px 16px;font-size:14px}
+.pers{border-style:dashed}
+.badge{font:500 11px ui-monospace,monospace;border:1px solid var(--line);color:var(--mu);padding:3px 8px;border-radius:6px;align-self:flex-start}
+#modal{position:fixed;inset:0;z-index:50;display:none;background:rgba(4,8,16,.78);backdrop-filter:blur(6px);padding:24px;overflow-y:auto}
+#modal.open{display:block}
+.sheet{max-width:820px;margin:20px auto;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:36px;position:relative;animation:up .3s ease}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+#close{position:absolute;right:16px;top:16px;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:10px;width:40px;height:40px;font-size:18px;cursor:pointer}
+.sheet h2{font-size:32px;margin-bottom:6px}
+.sheet h4{font:600 12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin:26px 0 8px}
+.sheet p,.sheet li{color:var(--mu);margin:0 0 8px}.sheet ul{padding-left:18px;margin:0}
+.sheet .note{border-left:3px solid var(--ac);background:rgba(34,211,238,.06);padding:10px 14px;border-radius:0 8px 8px 0}
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.ci{display:flex;gap:14px;align-items:center;padding:16px 18px;margin-bottom:12px}
+.ci small{display:block;color:var(--mu);font-size:12px}
+.ci button{margin-left:auto;background:none;border:1px solid var(--line);color:var(--mu);border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer}
+form{display:grid;gap:16px}
+label{font-size:14px;font-weight:500;display:grid;gap:6px}
+input,textarea{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--tx);font:inherit;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--ac)}
+.err{color:#fda4af;font-size:13px;min-height:0;font-weight:400}
+[aria-invalid=true]{border-color:#fb7185}
+#fmsg{font-size:14px;color:var(--mu)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mu);font-size:14px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){
+ #burger{display:block}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 24px}
+ nav ul.open{display:flex}nav ul a{display:block;padding:12px 0;border:0}
+ .g2,.g3,.about,.ct{grid-template-columns:1fr}
+ section{padding:70px 0}.sheet{padding:26px 20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="logo" href="#home">Sri Phani<span>.</span></a>
+<button id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<section id="home"><div class="wrap">
+<div class="tag"><span class="dot"></span>Hyderabad, India</div>
+<h1>BANALA SRI PHANI</h1>
+<div class="role">Python Backend Developer</div>
+<p class="intro">I build backend functionality, REST APIs and business logic with Python, Flask and MongoDB, for microservices-based inventory planning and supply chain applications.</p>
+<div class="row">
+<a class="btn p" href="#projects">Explore My Work &rarr;</a>
+<a class="btn" href="resume.pdf" download>Download Resume</a>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+<div class="soc">
+<a id="lnk" href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.86h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75z"/></svg></a>
+<a id="gh" href="#" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+</div>
+<div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">MongoDB</span><span class="chip">Microservices</span><span class="chip">Inventory &amp; Supply Chain</span></div>
+</div></section>
+
+<section id="about" style="background:var(--bg2)"><div class="wrap rv">
+<div class="eyebrow">About</div><h2>Backend developer, supply chain focus</h2><p class="lead"></p>
+<div class="about"><div>
+<p>I’m a Python Backend Developer at Enmovil, working on inventory planning and indent management systems that help businesses decide what to stock, where to move it and when to replenish.</p>
+<p>My work covers backend logic, REST APIs, MongoDB operations and client data integrations. I’ve worked on both monolithic and microservices-based applications, including a reusable microservices platform designed to be deployed across multiple client projects.</p>
+<p>I started in IT through hands-on training as a Python Developer Intern, after a stint as a Relationship Manager at ICICI Bank. That banking background shaped how I handle client communication, attention to detail and follow-through on requirements.</p>
+</div><div class="facts">
+<div class="card"><b>CURRENT</b><span>Python Backend Developer, Enmovil</span></div>
+<div class="card"><b>FOCUS</b><span>Inventory planning, stock transfers, thresholds, indent scheduling</span></div>
+<div class="card"><b>ARCHITECTURE</b><span>Monolithic and microservices applications</span></div>
+</div></div></div></section>
+
+<section id="skills"><div class="wrap rv">
+<div class="eyebrow">Skills</div><h2>Technical toolkit</h2><p class="lead">The technologies and practices I use day to day.</p>
+<div class="grid g3" id="skillgrid"></div>
+</div></section>
+
+<section id="experience" style="background:var(--bg2)"><div class="wrap rv">
+<div class="eyebrow">Experience</div><h2>Where I’ve worked</h2><p class="lead"></p>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="projects"><div class="wrap rv">
+<div class="eyebrow">Projects</div><h2>Featured case studies</h2><p class="lead">Real client applications I’ve contributed to, plus one personal technical project. Open any card for the full case study.</p>
+<div class="sub">Professional client projects</div>
+<div class="grid g3" id="pro" style="margin-bottom:44px"></div>
+<div class="sub">Additional technical project (personal / academic)</div>
+<div class="grid" id="per" style="max-width:520px"></div>
+</div></section>
+
+<section id="education" style="background:var(--bg2)"><div class="wrap rv">
+<div class="eyebrow">Education</div><h2>Education &amp; certifications</h2><p class="lead"></p>
+<div class="grid g2">
+<div class="card"><div class="when">Graduated July 2024</div><h3 style="font-size:22px;margin:6px 0">Bachelor of Engineering, Information Technology</h3><div class="org" style="color:var(--mu)">Matrusri Engineering College</div></div>
+<div class="card"><h3 style="font-size:20px;margin-bottom:12px">Certifications</h3><ul style="margin:0;padding-left:18px;color:var(--mu)"><li>Python Training Certification, IIT Bombay</li><li>HTML Training Certification, IIT Bombay</li><li>Android Application Development, Workshop</li></ul></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap rv">
+<div class="eyebrow">Contact</div><h2>Let’s talk</h2><p class="lead">Open to backend developer opportunities. Send a message or reach out directly.</p>
+<div class="ct"><div>
+<div class="card ci"><div><small>Email</small><a href="mailto:phanisribanala@gmail.com">phanisribanala@gmail.com</a></div><button data-copy="phanisribanala@gmail.com">Copy</button></div>
+<div class="card ci"><div><small>Phone</small><a href="tel:+919603362369">+91 9603362369</a></div><button data-copy="+91 9603362369">Copy</button></div>
+<div class="card ci"><div><small>Location</small>Hyderabad, India</div></div>
+</div>
+<form id="f" novalidate>
+<label>Name<input name="name" autocomplete="name"><span class="err"></span></label>
+<label>Email<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+<label>Subject<input name="subject"><span class="err"></span></label>
+<label>Message<textarea name="message" rows="5"></textarea><span class="err"></span></label>
+<div class="row"><button class="btn p" type="submit">Send Message</button><span id="fmsg" role="status"></span></div>
+</form></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; <span id="yr"></span> Banala Sri Phani &middot; Python Backend Developer</div></footer>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet"><button id="close" aria-label="Close">&#10005;</button><div id="mbody"></div></div></div>
+
+<script>
+const CFG={linkedin:"",github:"",email:"phanisribanala@gmail.com"};
+const SKILLS=[
+["PL","Programming",["Python","SQL"]],
+["BE","Backend Development",["Flask","REST API Development","Backend Logic","Microservices"]],
+["LB","Python Libraries",["Pandas","NumPy"]],
+["DB","Database",["MongoDB"]],
+["DH","Data Handling",["Data Cleaning","Data Processing","Data Validation","Data Merging"]],
+["TL","Tools",["Git","GitHub","Postman","MS Excel"]],
+["DM","Domain",["Inventory Management","Supply Chain Applications","Stock Management","Business Logic Implementation"]],
+["PS","Professional",["Problem Solving","Team Coordination","Client Communication","Documentation","Requirement Understanding"]]
+];
+const EXP=[
+{main:1,when:"April 2026 – Present",role:"Python Backend Developer",org:"Enmovil",pts:["Contributed to a reusable, microservices-based, end-to-end inventory planning and indent management system built with Python and Flask, designed for deployment across multiple client projects.","Developed backend functionality and business logic for inventory transactions, stock transfers, threshold calculations and indent scheduling.","Developed and integrated RESTful APIs, implemented MongoDB operations and integrated client data sources for inventory modules.","Implemented client-specific requirements, supported product deployments, debugged issues and worked on application performance optimization."],tech:["Python","Flask","MongoDB","REST APIs","Microservices"]},
+{when:"December 2025 – March 2026",role:"Python Developer Intern",org:"Enmovil",pts:["Completed hands-on training in Python, Pandas, NumPy and MongoDB.","Assisted with data processing, validation, backend tasks and documentation."],tech:["Python","Pandas","NumPy","MongoDB","Flask"]},
+{when:"May 2025 – December 2025",role:"Relationship Manager",org:"ICICI Bank",pts:["Managed customer queries, banking requests and account-related processes with attention to detail and follow-ups.","Built a client-facing foundation in communication, documentation and process discipline that I now apply when working with clients on requirements."],tech:["Customer Relationship Management","Banking Operations","Documentation","Client Communication"]}
+];
+const PROJ=[
+{id:"twt",pro:1,title:"The Whole Truth",sub:"Inventory Planning System",dom:"FMCG",tech:["Python","Flask","MongoDB"],short:"Maintained and enhanced a live FMCG inventory planning application, covering B2B/B2C calculations and automated daily reporting.",
+ over:"A live inventory planning application in the FMCG domain. My role was production maintenance and backend enhancement.",
+ prob:"FMCG businesses need reliable, current inventory numbers for both business-to-business and business-to-consumer sales channels. If data fails to load correctly or norms are produced by hand, planning decisions slow down or rest on wrong numbers.",
+ sol:"A live inventory planning application that calculates inventory for B2B and B2C channels and delivers daily inventory norms to stakeholders.",
+ resp:["Maintained the live application by resolving data-fetching issues.","Implemented B2B/B2C inventory calculations.","Automated daily inventory norms file generation and email delivery using scheduled cron jobs.","Updated backend business logic based on client requirements."],
+ impl:"Backend work in Python and Flask with MongoDB as the data store. Daily file generation and email delivery run on scheduled cron jobs.",
+ imp:"Daily inventory norms reach the team automatically instead of manually, and data-fetching problems in a live application were resolved."},
+{id:"end",pro:1,title:"Endurance Technologies",sub:"Indent Management System",dom:"Manufacturing / Supply Chain",tech:["Python","Flask","REST APIs","MongoDB","Microservices"],short:"Replaced manual Excel uploads with automated client API integrations in a reusable indent management platform.",
+ over:"A reusable microservices-based inventory planning and indent management solution that supports inventory replenishment.",
+ prob:"Planning teams were loading Sales, Orders, GRN and Current Stock data through manual Excel uploads, which was slow and error-prone. Gaps in master data, such as missing locations and SKUs, led to missed indents.",
+ sol:"Client data is now retrieved automatically through API integrations and feeds threshold-based inventory planning that identifies stock deficits, excess inventory and replenishment requirements.",
+ resp:["Integrated client APIs for Sales, Orders, GRN and Current Stock, replacing manual Excel uploads with automated data retrieval.","Worked on AI-driven demand forecast integration and threshold-based inventory planning.","Debugged master data issues involving missing locations and SKUs.","Worked with the client to resolve data gaps."],
+ impl:"Python and Flask microservices with REST API integrations and MongoDB operations. My work on the AI-driven forecast was integrating forecast output into the planning flow. I did not build the forecasting models or pipelines.",
+ imp:"Data processing time reduced by approximately 98%, and missed indent cases reduced by approximately 50% in subsequent planning cycles.",
+ note:"98% and 50% are results stated on my resume."},
+{id:"lot",pro:1,title:"Lotte",sub:"Inventory Planning & FTL Management System",dom:"Food & Beverage / Supply Chain",tech:["Python","Flask","REST APIs","MongoDB","Microservices"],short:"S&OP-based planning, threshold calculations, 14-day indent scheduling and full-truck-load planning logic.",
+ over:"An inventory planning solution involving S&OP-based inventory planning, threshold calculations and indent scheduling.",
+ prob:"Businesses must keep enough stock at each location without over-stocking, and move goods efficiently. Sending half-empty trucks wastes transport cost, so shipments need to be planned around real truck capacity.",
+ sol:"S&OP (Sales and Operations Planning) aligns demand and supply plans. On top of this, threshold calculations flag when stock needs replenishing, indents are scheduled over a 14-day horizon, and FTL (full truck load) planning groups shipments to fill trucks.",
+ resp:["Worked on S&OP-based inventory planning.","Worked on threshold calculations and 14-day indent scheduling.","Contributed to FTL planning logic using stock availability, product volume and truck capacity against a 90% utilization target."],
+ impl:"Python and Flask microservices with MongoDB. FTL logic compares available stock and product volume with truck capacity, aiming for a 90% utilization target.",
+ imp:"Replenishment is planned ahead on a 14-day schedule, and shipments are planned to use truck capacity efficiently."},
+{id:"air",pro:0,title:"Virtual Air Canvas",sub:"Using Python OpenCV",dom:"Computer Vision",tech:["Python","OpenCV","Computer Vision"],short:"A virtual drawing application using real-time colour detection and marker tracking.",
+ over:"A virtual drawing application built using Python. This is an additional personal/academic project, separate from my professional client work.",
+ prob:"Drawing normally needs a physical surface or a mouse and tablet. This project explores drawing in the air with just a camera.",
+ sol:"The application tracks a coloured marker in the camera feed and turns its movement into drawing strokes on a virtual canvas.",
+ resp:["Built a virtual drawing application using real-time colour detection and marker tracking."],
+ impl:"Python with OpenCV, using real-time colour detection to locate and track the marker across video frames.",
+ imp:"A hands-on computer vision project that strengthened my Python skills."}
+];
+const $=(s,e=document)=>e.querySelector(s);
+const chips=a=>a.map(t=>`<span class="chip">${t}</span>`).join("");
+$("#skillgrid").innerHTML=SKILLS.map(s=>`<div class="card skill"><h3><i>${s[0]}</i>${s[1]}</h3><div class="row" style="gap:8px">${chips(s[2])}</div></div>`).join("");
+$("#tl").innerHTML=EXP.map(e=>`<div class="card ${e.main?"main":""}"><div class="when">${e.when}</div><h3>${e.role}</h3><div class="org">${e.org}</div><ul>${e.pts.map(p=>`<li>${p}</li>`).join("")}</ul><div class="row" style="gap:8px">${chips(e.tech)}</div></div>`).join("");
+const card=p=>`<article class="card proj ${p.pro?"":"pers"}"><div class="dom">${p.dom}</div>${p.pro?"":'<span class="badge">PERSONAL / ACADEMIC</span>'}<h3>${p.title}</h3><div style="font-weight:500">${p.sub}</div><p>${p.short}</p><div class="row" style="gap:8px">${chips(p.tech)}</div><button class="btn" data-p="${p.id}">View Project Details</button></article>`;
+$("#pro").innerHTML=PROJ.filter(p=>p.pro).map(card).join("");
+$("#per").innerHTML=PROJ.filter(p=>!p.pro).map(card).join("");
+$("#yr").textContent=new Date().getFullYear();
+for(const[k,id]of[["linkedin","lnk"],["github","gh"]]){const a=$("#"+id);if(CFG[k])a.href=CFG[k];else a.style.display="none"}
+
+// modal
+const M=$("#modal");let last=null;
+function openP(id){const p=PROJ.find(x=>x.id===id);last=document.activeElement;
+ $("#mbody").innerHTML=`<div class="dom" style="font:500 12px ui-monospace,monospace;color:var(--ac);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px">${p.pro?"Professional client project":"Personal / academic project"} &middot; ${p.dom}</div><h2 id="mt">${p.title}</h2><p style="font-weight:500;color:var(--tx)">${p.sub}</p><div class="row" style="gap:8px">${chips(p.tech)}</div>
+ <h4>Overview</h4><p>${p.over}</p><h4>Business problem</h4><p>${p.prob}</p><h4>Solution &amp; functionality</h4><p>${p.sol}</p>
+ <h4>My responsibilities</h4><ul>${p.resp.map(r=>`<li>${r}</li>`).join("")}</ul><h4>Technical implementation</h4><p>${p.impl}</p>
+ <h4>Business impact</h4><p>${p.imp}</p>${p.note?`<p class="note">${p.note}</p>`:""}`;
+ M.classList.add("open");document.body.style.overflow="hidden";$("#close").focus();M.scrollTop=0}
+function closeP(){M.classList.remove("open");document.body.style.overflow="";last&&last.focus()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)openP(b.dataset.p);if(e.target===M)closeP()});
+$("#close").onclick=closeP;
+document.addEventListener("keydown",e=>{
+ if(!M.classList.contains("open"))return;
+ if(e.key==="Escape")closeP();
+ if(e.key==="Tab"){const f=[...M.querySelectorAll("button,a,[tabindex]")];const i=f.indexOf(document.activeElement);
+  if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+
+// nav
+const bg=$("#burger"),menu=$("#menu");
+bg.onclick=()=>{const o=menu.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+menu.addEventListener("click",e=>{if(e.target.tagName==="A"){menu.classList.remove("open");bg.setAttribute("aria-expanded",false)}});
+const links=[...menu.querySelectorAll("a")];
+try{const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s=>so.observe(s));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(r=>ro.observe(r))}catch(_){document.querySelectorAll(".rv").forEach(r=>r.classList.add("in"))}
+
+// copy
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;
+ const t=b.dataset.copy,done=()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1500)};
+ try{navigator.clipboard.writeText(t).then(done,done)}catch(_){done()}});
+
+// form
+const F=$("#f");
+function validate(){let ok=true;const d=Object.fromEntries(new FormData(F));
+ const rules={name:v=>v.trim().length<2&&"Please enter your name.",email:v=>!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)&&"Enter a valid email address.",subject:v=>v.trim().length<3&&"Please add a subject.",message:v=>v.trim().length<10&&"Message should be at least 10 characters."};
+ for(const k in rules){const el=F.elements[k],m=rules[k](d[k]||"");el.setAttribute("aria-invalid",!!m);el.nextElementSibling.textContent=m||"";if(m)ok=false}
+ return ok}
+F.addEventListener("submit",e=>{e.preventDefault();if(!validate()){F.querySelector("[aria-invalid=true]").focus();return}
+ sendMessage(Object.fromEntries(new FormData(F)))});
+// No email service is configured: this opens the visitor's mail app with a prefilled message.
+// To send directly, replace the body of sendMessage with a Formspree / EmailJS request.
+function sendMessage(d){
+ const body=`${d.message}\n\nFrom: ${d.name} (${d.email})`;
+ location.href=`mailto:${CFG.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(body)}`;
+ $("#fmsg").textContent="Opening your email app to send this message…"}
+</script>
+</body>
+</html>
